@@ -22,3 +22,5 @@ Convert an ebook to text:
 ## Conventions
 - No comments in code unless asked.
 - Verify: N/A
+
+Agent7: read Agents7.md first.

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>books — ebooks to plain text</title>
+  <meta name="description" content="Convert epub, mobi and pdf files to plain text, and search and download Project Gutenberg books from the shell.">
+  <link rel="icon" type="image/svg+xml" href="img/books.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">
+      <img src="img/books.svg" alt="" width="36" height="36">
+      <span>books</span>
+    </a>
+    <nav>
+      <a href="#parts">Parts</a>
+      <a href="#use">Use</a>
+      <a href="https://github.com/veto8/books">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-icon" src="img/books.svg" alt="books logo" width="132" height="132">
+      <div class="hero-copy">
+        <p class="eyebrow">Python · Bash · Phoenix</p>
+        <h1>books</h1>
+        <p class="lead">Convert epub, mobi and pdf files to plain text, and find and download public domain books from Project Gutenberg.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/veto8/books">View source</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="parts">
+      <h2>Parts</h2>
+      <div class="cards">
+        <article>
+          <h3>Converter</h3>
+          <p>A Python command, <code>extract-text</code>, for one file or a whole directory of epub, mobi and pdf files.</p>
+        </article>
+        <article>
+          <h3>Gutenberg scripts</h3>
+          <p>Shell scripts to search the catalog, show book details and download a book as text and epub.</p>
+        </article>
+        <article>
+          <h3>Reader</h3>
+          <p>A Phoenix LiveView web app to browse the catalog and read books in the browser. In development.</p>
+        </article>
+        <article>
+          <h3>Corpus list</h3>
+          <p><code>CORPUS.md</code> lists public text corpora, with sources and licensing notes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="use">
+      <h2>Use</h2>
+      <pre><code># task menu
+./ask.sh
+
+# search Project Gutenberg
+./gutenberg_api/search.sh "mark twain"
+
+# download book 1995 as text and epub
+./gutenberg_api/download.sh 1995 ~/books</code></pre>
+      <p class="hint">The Gutenberg scripts need <code>curl</code>, and most also need <code>jq</code>.</p>
+    </section>
+  </main>
+
+  <footer>
+    books · <a href="https://github.com/veto8/books">veto8/books</a>
+  </footer>
+</body>
+</html>
